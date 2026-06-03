@@ -1,0 +1,223 @@
+{
+  "$schema_note": "D3 정격 파라미터 사전 — spec_iec_category.md §6-A. 기기군(F1 기능군)별로 그 표준들이 규정/정격하는 물리량 템플릿. D1 마스터의 rating_parameters[] 작성 시 controlled vocabulary로 사용한다.",
+  "meta": {
+    "doc": "iec_rating_parameters.json",
+    "role": "D3 정격 파라미터 사전(기기군별 정격 항목 템플릿)",
+    "spec_ref": "spec_iec_category.md §6-A",
+    "version": "0.1-draft",
+    "created": "2026-05-30",
+    "author": "kimghw (KR)",
+    "principle": [
+      "정격 파라미터 = '그 표준이 무엇을 정격/규정하는가'(기기 사양 관점). 표준 선택축(§6-B 결정축)과 분리.",
+      "전류(A)는 표준 '선택축'은 아니나 '정격 항목'으로는 핵심. current_is_scope_selector 플래그는 기기군/표준별로 차등(예: 60947-2=false, 60898-1=true).",
+      "각 D1 레코드는 본 사전에서 기기군을 골라 해당 param 집합을 채운다. 값/범위·단위·조항은 표준별로 기입."
+    ],
+    "param_record_shape": {
+      "param": "파라미터명(국문/기호)",
+      "symbol": "표준 기호(있으면)",
+      "unit": "단위",
+      "is_scope_selector": "이 파라미터가 표준 적용경계로 쓰이는지(표준별 차등, 기본 false)",
+      "note": "비고"
+    }
+  },
+  "equipment_groups": {
+    "rotating_machines": {
+      "label": "회전전기기계(전동기·발전기)",
+      "f1_category": {"L2": "EQP-01 회전전기기계", "L3": "전동기/발전기"},
+      "primary_standards": ["IEC 60034 시리즈", "선박: IEC 60092-301"],
+      "parameters": [
+        {"param": "정격출력", "symbol": "P_N", "unit": "kW", "is_scope_selector": true, "note": "60092-301은 750 W 이상을 Scope 경계로 명시"},
+        {"param": "정격전압", "symbol": "U_N", "unit": "V", "is_scope_selector": false},
+        {"param": "정격전류", "symbol": "I_N", "unit": "A", "is_scope_selector": false},
+        {"param": "정격주파수", "symbol": "f_N", "unit": "Hz", "is_scope_selector": false},
+        {"param": "극수/정격회전수", "symbol": "n_N", "unit": "min^-1", "is_scope_selector": false},
+        {"param": "역률", "symbol": "cosφ", "unit": "-", "is_scope_selector": false},
+        {"param": "효율등급", "symbol": "IE", "unit": "-", "is_scope_selector": false, "note": "IE1~IE5, IEC 60034-30-1"},
+        {"param": "사용종별(듀티)", "symbol": "S", "unit": "-", "is_scope_selector": false, "note": "S1~S10"},
+        {"param": "절연등급/온도상승", "symbol": "-", "unit": "K/°C", "is_scope_selector": false},
+        {"param": "보호등급", "symbol": "IP", "unit": "-", "is_scope_selector": false, "note": "IEC 60034-5"},
+        {"param": "냉각방식", "symbol": "IC", "unit": "-", "is_scope_selector": false, "note": "IEC 60034-6"}
+      ]
+    },
+    "power_transformers": {
+      "label": "전력변압기",
+      "f1_category": {"L2": "EQP-02 변압기·리액터", "L3": "전력변압기"},
+      "primary_standards": ["IEC 60076 시리즈"],
+      "parameters": [
+        {"param": "정격용량", "symbol": "S_r", "unit": "kVA/MVA", "is_scope_selector": true, "note": "60076-1 제외경계: 단상<1 kVA, 삼상<5 kVA"},
+        {"param": "1차/2차 정격전압", "symbol": "U_r", "unit": "kV", "is_scope_selector": false},
+        {"param": "정격주파수", "symbol": "f_r", "unit": "Hz", "is_scope_selector": false},
+        {"param": "결선·벡터군", "symbol": "-", "unit": "-", "is_scope_selector": false, "note": "예 Dyn11"},
+        {"param": "단락임피던스", "symbol": "u_k", "unit": "%", "is_scope_selector": false},
+        {"param": "냉각방식", "symbol": "-", "unit": "-", "is_scope_selector": false, "note": "ONAN/ONAF 등"},
+        {"param": "절연등급(LI/AC)", "symbol": "-", "unit": "kV", "is_scope_selector": false},
+        {"param": "탭범위", "symbol": "-", "unit": "%", "is_scope_selector": false}
+      ]
+    },
+    "small_transformers_psu": {
+      "label": "소형변압기·리액터·전원장치(안전)",
+      "f1_category": {"L2": "EQP-02 변압기·리액터", "L3": "소형변압기/전원장치"},
+      "primary_standards": ["IEC 61558 시리즈"],
+      "parameters": [
+        {"param": "정격공급전압", "symbol": "-", "unit": "V AC", "is_scope_selector": true, "note": "61558-1 ≤1000 V AC"},
+        {"param": "정격공급주파수", "symbol": "-", "unit": "Hz", "is_scope_selector": true, "note": "61558-1 ≤500 Hz"},
+        {"param": "정격출력", "symbol": "-", "unit": "VA", "is_scope_selector": false},
+        {"param": "과전압범주", "symbol": "OVC", "unit": "-", "is_scope_selector": false, "note": "I~IV"},
+        {"param": "보호등급(절연)", "symbol": "-", "unit": "-", "is_scope_selector": false}
+      ]
+    },
+    "instrument_transformers": {
+      "label": "계기용 변성기(CT/VT)",
+      "f1_category": {"L2": "EQP-02 변압기·리액터", "L3": "계기용변성기"},
+      "primary_standards": ["IEC 61869 시리즈"],
+      "parameters": [
+        {"param": "공칭전압", "symbol": "-", "unit": "kV", "is_scope_selector": true, "note": "61869-1 >1 kV AC / >1.5 kV DC"},
+        {"param": "정격주파수", "symbol": "f_r", "unit": "Hz", "is_scope_selector": true, "note": "61869-1 15~400 Hz 또는 DC"},
+        {"param": "변성비", "symbol": "-", "unit": "-", "is_scope_selector": false},
+        {"param": "정확도등급", "symbol": "-", "unit": "-", "is_scope_selector": false, "note": "예 0.2, 0.5, 5P"},
+        {"param": "정격부담", "symbol": "-", "unit": "VA", "is_scope_selector": false}
+      ]
+    },
+    "lv_switchgear": {
+      "label": "저압 개폐·제어기기(차단기·접촉기·단로기)",
+      "f1_category": {"L2": "EQP-04 저압 개폐·제어", "L3": "저압개폐기기"},
+      "primary_standards": ["IEC 60947 시리즈"],
+      "parameters": [
+        {"param": "정격절연전압", "symbol": "U_i", "unit": "V", "is_scope_selector": false},
+        {"param": "정격사용전압", "symbol": "U_e", "unit": "V", "is_scope_selector": true, "note": "60947 ≤1000 V AC / ≤1500 V DC"},
+        {"param": "정격전류", "symbol": "I_n/I_e", "unit": "A", "is_scope_selector": false, "note": "60947-2: 전류 무관(선택축 아님)"},
+        {"param": "정격차단용량", "symbol": "I_cu/I_cs", "unit": "kA", "is_scope_selector": false},
+        {"param": "정격단시간내전류", "symbol": "I_cw", "unit": "kA", "is_scope_selector": false},
+        {"param": "정격투입용량", "symbol": "I_cm", "unit": "kA", "is_scope_selector": false},
+        {"param": "사용범주", "symbol": "-", "unit": "-", "is_scope_selector": false, "note": "AC-3, AC-4, AC-21~23 등"},
+        {"param": "극수", "symbol": "-", "unit": "-", "is_scope_selector": false},
+        {"param": "정격주파수", "symbol": "f", "unit": "Hz", "is_scope_selector": false},
+        {"param": "보호등급", "symbol": "IP", "unit": "-", "is_scope_selector": false}
+      ]
+    },
+    "household_cb": {
+      "label": "가정용 회로차단기(MCB/RCBO 등)",
+      "f1_category": {"L2": "EQP-04 저압 개폐·제어", "L3": "가정용 차단기"},
+      "primary_standards": ["IEC 60898 시리즈", "IEC 61009(RCBO)", "IEC 61008(RCCB)"],
+      "parameters": [
+        {"param": "정격전압", "symbol": "U_n", "unit": "V", "is_scope_selector": true, "note": "60898-1 ≤440 V(상간)"},
+        {"param": "정격전류", "symbol": "I_n", "unit": "A", "is_scope_selector": true, "note": "60898-1 ≤125 A — 전류가 Scope 경계!"},
+        {"param": "정격단락용량", "symbol": "I_cn", "unit": "A", "is_scope_selector": true, "note": "60898-1 ≤25000 A"},
+        {"param": "순시동작특성", "symbol": "-", "unit": "-", "is_scope_selector": false, "note": "B/C/D"}
+      ]
+    },
+    "lv_assemblies": {
+      "label": "저압 스위치기어·컨트롤기어 어셈블리(배전반)",
+      "f1_category": {"L2": "EQP-04 저압 개폐·제어", "L3": "저압 어셈블리"},
+      "primary_standards": ["IEC 61439 시리즈", "선박: IEC 60092-302-2"],
+      "parameters": [
+        {"param": "정격전압", "symbol": "U_n", "unit": "V", "is_scope_selector": true, "note": "≤1000 V AC / ≤1500 V DC"},
+        {"param": "정격전류/그룹정격전류", "symbol": "I_n/I_ng", "unit": "A", "is_scope_selector": false},
+        {"param": "정격단시간내전류", "symbol": "I_cw", "unit": "kA", "is_scope_selector": false},
+        {"param": "정격피크내전류", "symbol": "I_pk", "unit": "kA", "is_scope_selector": false},
+        {"param": "보호등급", "symbol": "IP", "unit": "-", "is_scope_selector": false},
+        {"param": "내부구획형식", "symbol": "Form", "unit": "-", "is_scope_selector": false, "note": "Form 1~4"}
+      ]
+    },
+    "hv_switchgear": {
+      "label": "고압 개폐·제어기기(GIS/AIS·차단기·단로기)",
+      "f1_category": {"L2": "EQP-03 고압 개폐·제어", "L3": "고압개폐기기"},
+      "primary_standards": ["IEC 62271 시리즈"],
+      "parameters": [
+        {"param": "정격전압", "symbol": "U_r", "unit": "kV", "is_scope_selector": true, "note": "62271-1 >1000 V AC"},
+        {"param": "정격주파수", "symbol": "f_r", "unit": "Hz", "is_scope_selector": true, "note": "62271-1 ≤60 Hz"},
+        {"param": "정격절연수준(BIL/AC)", "symbol": "-", "unit": "kV", "is_scope_selector": false},
+        {"param": "정격전류", "symbol": "I_r", "unit": "A", "is_scope_selector": false},
+        {"param": "정격단락차단전류", "symbol": "I_sc", "unit": "kA", "is_scope_selector": false},
+        {"param": "정격단시간내전류/지속시간", "symbol": "I_k/t_k", "unit": "kA/s", "is_scope_selector": false},
+        {"param": "정격피크내전류", "symbol": "I_p", "unit": "kA", "is_scope_selector": false}
+      ]
+    },
+    "fuses": {
+      "label": "퓨즈(고압·저압·소형)",
+      "f1_category": {"L2": "EQP-05 보호기기", "L3": "퓨즈"},
+      "primary_standards": ["IEC 60269(저압)", "IEC 60282(고압)", "IEC 60127(소형)"],
+      "parameters": [
+        {"param": "정격전압", "symbol": "U_n", "unit": "V/kV", "is_scope_selector": true},
+        {"param": "정격전류", "symbol": "I_n", "unit": "A", "is_scope_selector": false},
+        {"param": "정격차단용량", "symbol": "-", "unit": "kA", "is_scope_selector": false},
+        {"param": "동작범주(gG/aM 등)", "symbol": "-", "unit": "-", "is_scope_selector": false}
+      ]
+    },
+    "power_cables": {
+      "label": "전력케이블(압출절연)",
+      "f1_category": {"L2": "EQP-06 케이블·전선·도체", "L3": "전력케이블"},
+      "primary_standards": ["IEC 60502 시리즈(육상)", "선박: IEC 60092-350/353/354 등"],
+      "parameters": [
+        {"param": "정격전압", "symbol": "U_0/U(U_m)", "unit": "kV", "is_scope_selector": true, "note": "60502: 1~30 kV; 60092-350: ≤18/30(36) kV"},
+        {"param": "도체단면적", "symbol": "S", "unit": "mm²", "is_scope_selector": false},
+        {"param": "도체재질", "symbol": "-", "unit": "-", "is_scope_selector": false, "note": "Cu/Al — 60092는 동도체 한정"},
+        {"param": "허용전류", "symbol": "I_z", "unit": "A", "is_scope_selector": false},
+        {"param": "절연재질", "symbol": "-", "unit": "-", "is_scope_selector": false, "note": "XLPE/EPR/PVC"},
+        {"param": "난연·내화등급", "symbol": "-", "unit": "-", "is_scope_selector": false}
+      ]
+    },
+    "conductors": {
+      "label": "절연케이블용 도체",
+      "f1_category": {"L2": "EQP-06 케이블·전선·도체", "L3": "도체"},
+      "primary_standards": ["IEC 60228"],
+      "parameters": [
+        {"param": "공칭단면적", "symbol": "S", "unit": "mm²", "is_scope_selector": true, "note": "60228 Ed.4: 0.5~3500 mm²"},
+        {"param": "도체등급", "symbol": "class", "unit": "-", "is_scope_selector": false, "note": "class 1/2/5/6"},
+        {"param": "최대도체저항(20°C)", "symbol": "R", "unit": "Ω/km", "is_scope_selector": false}
+      ]
+    },
+    "ups": {
+      "label": "무정전전원장치(UPS)",
+      "f1_category": {"L2": "PWR-07 전력변환", "L3": "UPS"},
+      "primary_standards": ["IEC 62040 시리즈"],
+      "parameters": [
+        {"param": "입력/출력 정격전압", "symbol": "-", "unit": "V AC", "is_scope_selector": true, "note": "62040: 포트전압 ≤1000 V AC / ≤1500 V DC"},
+        {"param": "에너지저장장치 전압", "symbol": "-", "unit": "V DC", "is_scope_selector": true, "note": "≤1500 V DC"},
+        {"param": "정격출력", "symbol": "-", "unit": "kVA/kW", "is_scope_selector": false},
+        {"param": "성능분류", "symbol": "-", "unit": "-", "is_scope_selector": false, "note": "VFI/VI/VFD (62040-3)"}
+      ]
+    },
+    "batteries": {
+      "label": "정치형 축전지",
+      "f1_category": {"L2": "PWR-06 에너지저장·전지", "L3": "정치형 축전지"},
+      "primary_standards": ["IEC 60896 시리즈(연축전지)", "IEC 62619(리튬)"],
+      "parameters": [
+        {"param": "정격용량", "symbol": "C", "unit": "Ah", "is_scope_selector": false},
+        {"param": "셀 공칭전압", "symbol": "-", "unit": "V", "is_scope_selector": false, "note": "연축전지 2 V/cell"},
+        {"param": "float 전압/수명", "symbol": "-", "unit": "V/yr", "is_scope_selector": false}
+      ]
+    },
+    "protection_relays": {
+      "label": "보호계전기·측정계전기",
+      "f1_category": {"L2": "CTL-03 보호계전", "L3": "보호계전기"},
+      "primary_standards": ["IEC 60255 시리즈"],
+      "parameters": [
+        {"param": "정격보조전원전압", "symbol": "-", "unit": "V", "is_scope_selector": false},
+        {"param": "정격주파수", "symbol": "f", "unit": "Hz", "is_scope_selector": false},
+        {"param": "정확도/오차", "symbol": "-", "unit": "%", "is_scope_selector": false},
+        {"param": "절연/EMC 시험레벨", "symbol": "-", "unit": "-", "is_scope_selector": false}
+      ]
+    },
+    "surge_protection": {
+      "label": "피뢰기·서지보호장치(SPD)",
+      "f1_category": {"L2": "EQP-05 보호기기", "L3": "피뢰기/SPD"},
+      "primary_standards": ["IEC 60099(고압 피뢰기)", "IEC 61643(SPD)"],
+      "parameters": [
+        {"param": "정격전압/최대연속운전전압", "symbol": "U_c", "unit": "V/kV", "is_scope_selector": false},
+        {"param": "공칭방전전류", "symbol": "I_n", "unit": "kA", "is_scope_selector": false},
+        {"param": "전압보호레벨", "symbol": "U_p", "unit": "kV", "is_scope_selector": false}
+      ]
+    }
+  },
+  "non_rating_standard_groups": {
+    "note": "정격을 규정하지 않고 시험법/설치/시스템/EMC/안전환경을 다루는 표준군. rating_parameters[]가 비거나 최소이며, 적용은 결정축(F2 환경·F3 수평/수직)으로 표현.",
+    "examples": [
+      {"group": "EMC", "standards": ["IEC 60533(금속선체 선박)", "IEC 62742(비금속선체)", "IEC 61000"], "axis": "emission/immunity 시험레벨, 성능기준 A/B/C"},
+      {"group": "방폭 일반", "standards": ["IEC 60079-0"], "axis": "표준대기(-20~+60°C, 80~110 kPa), zone/EPL"},
+      {"group": "저압설비 설계", "standards": ["IEC 60364 시리즈"], "axis": "설치 설계·시공·검증 원칙(선박은 제외→60092)"},
+      {"group": "항해통신장비", "standards": ["IEC 60945"], "axis": "환경·EMC 시험(SOLAS 대응)"},
+      {"group": "외함보호/환경시험", "standards": ["IEC 60529(IP)", "IEC 60068", "IEC 60721"], "axis": "보호등급·환경분류(수평표준)"}
+    ]
+  }
+}

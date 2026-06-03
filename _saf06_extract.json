@@ -1,0 +1,706 @@
+[
+ {
+  "doc_id": "IEC 60945",
+  "edition": "4.0",
+  "year": 2002,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Maritime navigation and radiocommunication equipment and systems - General requirements - Methods of testing and required test results",
+  "title_ko": "해상 항법·무선통신 기기 및 시스템 - 일반요구 - 시험방법 및 요구 시험결과",
+  "tc_sc": "TC 80",
+  "ics": "47.020.70",
+  "f1": {
+   "L1": "MOB",
+   "L2": "MOB-03",
+   "L3": "해상 항법·통신장비",
+   "L4": "일반요구·시험",
+   "L5": null
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "선박·해양"
+  ],
+  "f3": "horizontal_group",
+  "f5": [
+   "시험방법",
+   "EMC",
+   "성능"
+  ],
+  "rating": [
+   {
+    "param": "환경시험(온도·진동·습도)·EMC·전원변동시험",
+    "value": "규정",
+    "unit": "-",
+    "clause": "본문"
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "...minimum performance requirements, methods of testing and required test results ... common to shipborne radio equipment, shipborne navigational equipment, and (EMC only) all other bridge-mounted equipment.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "webstore.iec.ch/en/publication/3959",
+   "accessed": "2026-05-30",
+   "type": "webstore"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "Ed.4:2002 + Corrigendum 1:2008"
+  }
+ },
+ {
+  "doc_id": "IEC 60034-5",
+  "edition": "5.0",
+  "year": 2020,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Rotating electrical machines - Part 5: Degrees of protection provided by the integral design of rotating electrical machines (IP code) - Classification",
+  "title_ko": "회전전기기계 - 제5부: 회전전기기계 일체설계에 의한 보호등급(IP 코드) - 분류",
+  "tc_sc": "TC 2",
+  "ics": "29.160.01",
+  "f1": {
+   "L1": "EQP",
+   "L2": "EQP-01",
+   "L3": "회전전기기계",
+   "L4": "보호등급(IP 코드)",
+   "L5": "Part 5"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반"
+  ],
+  "f3": "horizontal_group",
+  "f5": [
+   "성능",
+   "안전",
+   "용어·정의"
+  ],
+  "rating": [
+   {
+    "param": "보호등급 IP",
+    "value": "IP 0X~6X / X0~X8",
+    "unit": "-",
+    "is_scope_selector": false
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Gives definitions for standard degrees of protection provided by enclosures applicable to rotating electrical machines regarding protection of persons against contact with live/moving parts, protection against ingress of solid foreign objects/dust, and protection against harmful effects of ingress of water (IP code).",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.ansi.org/standards/iec/IEC60034Eden2020",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "현행 Ed.5:2020(Ed.4:2000+Amd1:2006 대체). BS EN판은 2024-01 corrigendum 포함. 일반 IP는 IEC 60529, 본편은 회전기 특화."
+  }
+ },
+ {
+  "doc_id": "IEC 60034-11",
+  "edition": "3.0",
+  "year": 2020,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Rotating electrical machines - Part 11: Thermal protection",
+  "title_ko": "회전전기기계 - 제11부: 열보호",
+  "tc_sc": "TC 2",
+  "ics": "29.160.01",
+  "f1": {
+   "L1": "EQP",
+   "L2": "EQP-01",
+   "L3": "회전전기기계",
+   "L4": "열보호",
+   "L5": "Part 11"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반"
+  ],
+  "f3": "vertical_product",
+  "f5": [
+   "제품요구사항",
+   "안전"
+  ],
+  "rating": [
+   {
+    "param": "열보호기/열검출기",
+    "value": "고정자 권선 내장형",
+    "unit": "-",
+    "is_scope_selector": false
+   },
+   {
+    "param": "절연 열등급",
+    "value": "thermal class별",
+    "unit": "°C",
+    "is_scope_selector": false
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Specifies requirements relating to the use of thermal protectors and thermal detectors incorporated into the stator windings or placed in other suitable positions in machines in order to protect them against serious damage due to thermal overloads.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/en/publication/64293",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "현행 Ed.3:2020(Ed.2:2004 대체). BS EN판은 2024 발행. | VERIFY-CORRECTED: edition/year는 정확(webstore pub 64293: Edition 3.0, 2020). 다만 공식 scope에 ≤1000 V 및 '단속도 삼상 농형 유도전동기, DOL/Y-Δ' 한정이 명시되어 있어 quant_scope 경계 정정. verdict는 scope 경계 정정 사유로 corrected."
+  }
+ },
+ {
+  "doc_id": "IEC 60034-14",
+  "edition": "4.0",
+  "year": 2018,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Rotating electrical machines - Part 14: Mechanical vibration of certain machines with shaft heights 56 mm and higher - Measurement, evaluation and limits of vibration severity",
+  "title_ko": "회전전기기계 - 제14부: 축높이 56 mm 이상 기계의 기계적 진동 - 진동 측정·평가·심각도 한계",
+  "tc_sc": "TC 2",
+  "ics": "29.160.01",
+  "f1": {
+   "L1": "EQP",
+   "L2": "EQP-01",
+   "L3": "회전전기기계",
+   "L4": "기계적 진동(축높이 ≥56 mm)",
+   "L5": "Part 14"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반",
+   "산업"
+  ],
+  "f3": "vertical_product",
+  "f5": [
+   "시험방법",
+   "성능"
+  ],
+  "rating": [
+   {
+    "param": "축높이",
+    "value": "≥56",
+    "unit": "mm",
+    "is_scope_selector": true
+   },
+   {
+    "param": "정격출력",
+    "value": "≤50",
+    "unit": "MW",
+    "is_scope_selector": true
+   },
+   {
+    "param": "운전속도",
+    "value": "120 ~ 15000",
+    "unit": "min^-1",
+    "is_scope_selector": true
+   },
+   {
+    "param": "진동심각도 한계",
+    "value": "등급별 규정",
+    "unit": "mm/s",
+    "is_scope_selector": false
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Specifies factory acceptance vibration test procedures and vibration limits for certain electrical machines when uncoupled from any load or prime mover. Applicable to DC and three-phase AC machines with shaft heights 56 mm and higher, rated output up to 50 MW, at operational speeds from 120 min-1 up to and including 15 000 min-1.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://store.accuristech.com/standards/iec-60034-14-ed-4-0-b-2018?product_id=2022996",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "현행 Ed.4:2018-08(Ed.3:2007 대체). 변경: free suspension 정의 명확화, rigid mount 대체법, 축키 옵션 개선."
+  }
+ },
+ {
+  "doc_id": "IEC 61000-4-2",
+  "edition": "3.0",
+  "year": 2025,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Electromagnetic compatibility (EMC) - Part 4-2: Testing and measurement techniques - Electrostatic discharge immunity test",
+  "title_ko": "전자파 양립성(EMC) - 제4-2부: 시험·측정기술 - 정전기 방전(ESD) 내성시험",
+  "tc_sc": "TC 77/SC 77B",
+  "ics": "33.100.20",
+  "f1": {
+   "L1": "SAF",
+   "L2": "SAF-04",
+   "L3": "EMC 시험·측정기술(basic)",
+   "L4": "정전기방전(ESD) 내성시험",
+   "L5": "Part 4-2"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반",
+   "산업"
+  ],
+  "f3": "horizontal_basic",
+  "f5": [
+   "EMC",
+   "시험방법"
+  ],
+  "rating": [
+   {
+    "param": "시험레벨(접촉/기중방전)",
+    "value": "예 ±2/4/6/8 kV(접촉), ±2/4/8/15 kV(기중)",
+    "unit": "kV",
+    "is_scope_selector": false
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Establishes a common and reproducible basis for evaluating the performance of electrical and electronic equipment when subjected to electrostatic discharges, from operators and to adjacent objects. Specifies ideal waveform of the discharge current, range of test levels, test equipment, setup, procedure, calibration and measurement uncertainty. Basic EMC publication.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/en/publication/68954",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "현행 갱신 주의: webstore 68954 = Ed.3.0:2025-03-07, status active(stability 2027), SC 77B(고주파현상), ICS 33.100.20, 2008 2판 대체. (2008 Ed.2.0은 구판). basic 수평표준(IEC Guide 107)."
+  }
+ },
+ {
+  "doc_id": "IEC 61000-4-3",
+  "edition": "4.0",
+  "year": 2020,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Electromagnetic compatibility (EMC) - Part 4-3: Testing and measurement techniques - Radiated, radio-frequency, electromagnetic field immunity test",
+  "title_ko": "전자파 양립성(EMC) - 제4-3부: 시험·측정기술 - 방사 무선주파 전자계 내성시험",
+  "tc_sc": "TC 77/SC 77B",
+  "ics": "33.100.20",
+  "f1": {
+   "L1": "SAF",
+   "L2": "SAF-04",
+   "L3": "EMC 시험·측정기술(basic)",
+   "L4": "방사 RF 전자계 내성시험",
+   "L5": "Part 4-3"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반",
+   "산업"
+  ],
+  "f3": "horizontal_basic",
+  "f5": [
+   "EMC",
+   "시험방법"
+  ],
+  "rating": [
+   {
+    "param": "시험레벨(전계강도)",
+    "value": "예 1/3/10 V/m",
+    "unit": "V/m",
+    "is_scope_selector": false
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Applicable to the immunity requirements of electrical and electronic equipment to radiated electromagnetic energy. Establishes test levels and required test procedures, and describes a consistent method to assess immunity against RF electromagnetic fields from RF sources not in close proximity to the EUT.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/en/publication/59849",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "webstore 59849 = Ed.4.0:2020. SC 77B, ICS 33.100.20. ANSI/iteh/en-standard 교차확인(Ed.4.0 en:2020). basic 수평표준."
+  }
+ },
+ {
+  "doc_id": "IEC 61000-4-6",
+  "edition": "5.0",
+  "year": 2023,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Electromagnetic compatibility (EMC) - Part 4-6: Testing and measurement techniques - Immunity to conducted disturbances, induced by radio-frequency fields",
+  "title_ko": "전자파 양립성(EMC) - 제4-6부: 시험·측정기술 - 무선주파 전계에 의해 유도된 전도성 외란 내성",
+  "tc_sc": "TC 77/SC 77B",
+  "ics": "33.100.20",
+  "f1": {
+   "L1": "SAF",
+   "L2": "SAF-04",
+   "L3": "EMC 시험·측정기술(basic)",
+   "L4": "전도성 RF 외란 내성시험",
+   "L5": "Part 4-6"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반",
+   "산업"
+  ],
+  "f3": "horizontal_basic",
+  "f5": [
+   "EMC",
+   "시험방법"
+  ],
+  "rating": [
+   {
+    "param": "주파수범위",
+    "value": "150 kHz~80 MHz",
+    "unit": "Hz",
+    "is_scope_selector": false
+   },
+   {
+    "param": "시험레벨",
+    "value": "예 1/3/10 V",
+    "unit": "V",
+    "is_scope_selector": false
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Relates to the conducted immunity requirements of electrical and electronic equipment to electromagnetic disturbances coming from intended RF transmitters in the frequency range 150 kHz to 80 MHz. Equipment without at least one conducting wire or cable that can couple it to the disturbing RF fields is excluded.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/en/publication/65586",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "webstore 65586 = Ed.5.0:2023. SC 77B, ICS 33.100.20. ANSI/iteh/ANSI blog 교차확인. basic 수평표준."
+  }
+ },
+ {
+  "doc_id": "IEC 61000-4-8",
+  "edition": "2.0",
+  "year": 2009,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Electromagnetic compatibility (EMC) - Part 4-8: Testing and measurement techniques - Power frequency magnetic field immunity test",
+  "title_ko": "전자파 양립성(EMC) - 제4-8부: 시험·측정기술 - 전원주파수 자기장 내성시험",
+  "tc_sc": "TC 77/SC 77A",
+  "ics": "33.100.20",
+  "f1": {
+   "L1": "SAF",
+   "L2": "SAF-04",
+   "L3": "EMC 시험·측정기술(basic)",
+   "L4": "전원주파수 자기장 내성시험",
+   "L5": "Part 4-8"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반",
+   "산업",
+   "발전·전력설비"
+  ],
+  "f3": "horizontal_basic",
+  "f5": [
+   "EMC",
+   "시험방법"
+  ],
+  "rating": [
+   {
+    "param": "전원주파수",
+    "value": "50/60",
+    "unit": "Hz",
+    "is_scope_selector": false
+   },
+   {
+    "param": "시험레벨(자계강도)",
+    "value": "예 1/3/10/30/100 A/m",
+    "unit": "A/m",
+    "is_scope_selector": false
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Relates to immunity requirements of equipment, under operational conditions, to magnetic disturbances at power frequencies 50 Hz and 60 Hz related to residential, commercial and industrial locations, power plants, and MV/HV sub-stations. Defines recommended test levels, equipment, setup and procedure. Basic EMC publication.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/en/publication/4229",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "webstore 4229 = Ed.2.0:2009-09, 1993 1판+AMD1:2000 대체. SC 77A, ICS 33.100.20. basic 수평표준."
+  }
+ },
+ {
+  "doc_id": "IEC 61000-4-11",
+  "edition": "3.0",
+  "year": 2020,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Electromagnetic compatibility (EMC) - Part 4-11: Testing and measurement techniques - Voltage dips, short interruptions and voltage variations immunity tests for equipment with input current up to 16 A per phase",
+  "title_ko": "전자파 양립성(EMC) - 제4-11부: 시험·측정기술 - 입력전류 16 A 이하 기기의 전압강하·순시정전·전압변동 내성시험",
+  "tc_sc": "TC 77/SC 77A",
+  "ics": "33.100.20",
+  "f1": {
+   "L1": "SAF",
+   "L2": "SAF-04",
+   "L3": "EMC 시험·측정기술(basic)",
+   "L4": "전압강하·순시정전·전압변동 내성시험(≤16 A/상)",
+   "L5": "Part 4-11"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반",
+   "가정·유사설비",
+   "산업"
+  ],
+  "f3": "horizontal_basic",
+  "f5": [
+   "EMC",
+   "시험방법"
+  ],
+  "rating": [
+   {
+    "param": "정격 입력전류",
+    "value": "≤16",
+    "unit": "A/상",
+    "is_scope_selector": true
+   },
+   {
+    "param": "전원주파수",
+    "value": "50/60",
+    "unit": "Hz",
+    "is_scope_selector": false
+   }
+  ],
+  "current_sel": true,
+  "scope_text": "Defines immunity test methods and range of preferred test levels for electrical and electronic equipment connected to low-voltage power supply networks for voltage dips, short interruptions and voltage variations. Applies to equipment with rated input current not exceeding 16 A per phase, for 50 Hz or 60 Hz AC networks.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/en/publication/63503",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "webstore 63503 = Ed.3.0:2020-01, 2004 2판+AMD1:2017 대체. SC 77A, ICS 33.100.20. 전류 16 A/상이 적용경계 → current_is_scope_selector=true. (>16 A는 61000-4-34)."
+  }
+ },
+ {
+  "doc_id": "IEC 60598-1",
+  "edition": "10.0",
+  "year": 2024,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Luminaires - Part 1: General requirements and tests",
+  "title_ko": "등기구 - 제1부: 일반 요구사항 및 시험",
+  "tc_sc": "TC 34 / SC 34D",
+  "ics": "29.140.40",
+  "f1": {
+   "L1": "APP",
+   "L2": "APP-03",
+   "L3": "등기구(luminaire)",
+   "L4": "일반요구·시험(공통)",
+   "L5": "Part 1"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반",
+   "가정·유사설비"
+  ],
+  "f3": "vertical_product",
+  "f5": [
+   "제품요구사항",
+   "안전",
+   "시험방법",
+   "치수·구조"
+  ],
+  "rating": [
+   {
+    "param": "정격공급전압",
+    "value": "≤1000",
+    "unit": "V",
+    "is_scope_selector": true
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Specifies general requirements for luminaires, incorporating electric light sources for operation from supply voltages up to 1000 V. Requirements for semi-luminaires are included. Covers classification, marking, mechanical and electrical construction, and tests.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/en/publication/66620",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "현행 Ed.10.0:2024 (9th ed 2020 대체). ISO/IEC Directives 정합 구조개편, SPD/SPC 요구 개정, 전지사용 등기구 Annex W 신설, 광생물안전 요구 개정. 2차출처 다수가 Ed.9:2020 오기 — 신판 반영 필수"
+  }
+ },
+ {
+  "doc_id": "IEC 60598-2-22",
+  "edition": "5.0",
+  "year": 2021,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Luminaires - Part 2-22: Particular requirements - Luminaires for emergency lighting",
+  "title_ko": "등기구 - 제2-22부: 개별 요구사항 - 비상조명용 등기구",
+  "tc_sc": "TC 34 / SC 34D",
+  "ics": "29.140.40",
+  "f1": {
+   "L1": "APP",
+   "L2": "APP-03",
+   "L3": "등기구(luminaire)",
+   "L4": "비상조명용 등기구",
+   "L5": "Part 2-22"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반",
+   "가정·유사설비"
+  ],
+  "f3": "vertical_product",
+  "f5": [
+   "제품요구사항",
+   "안전",
+   "시험방법"
+  ],
+  "rating": [
+   {
+    "param": "비상전원 공급전압",
+    "value": "≤1000",
+    "unit": "V",
+    "is_scope_selector": true
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Specifies requirements for emergency luminaires for use with electric light sources on emergency power supplies not exceeding 1000 V. Covers self-contained and centrally supplied emergency luminaires, including lithium battery and EDLC requirements.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/en/publication/61770",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "현행 Ed.5.0:2021-12 (Ed.4.0:2014/A1:2017 대체). 리튬전지·전기이중층콘덴서(EDLC) 신규요구, rest/inhibiting mode 갱신"
+  }
+ },
+ {
+  "doc_id": "IEC 62471",
+  "edition": "1.0",
+  "year": 2006,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Photobiological safety of lamps and lamp systems",
+  "title_ko": "램프 및 램프시스템의 광생물학적 안전성",
+  "tc_sc": "TC 34 / SC 34A",
+  "ics": "29.140.01 / 17.180.20",
+  "f1": {
+   "L1": "APP",
+   "L2": "APP-03",
+   "L3": "광원 안전(광생물안전)",
+   "L4": "광생물학적 위험 평가·분류",
+   "L5": null
+  },
+  "secondary": [
+   "SAF-06",
+   "MED-02"
+  ],
+  "f2": [
+   "일반"
+  ],
+  "f3": "horizontal_group",
+  "f5": [
+   "안전",
+   "시험방법",
+   "성능"
+  ],
+  "rating": [
+   {
+    "param": "파장범위",
+    "value": "200~3000",
+    "unit": "nm",
+    "is_scope_selector": true
+   },
+   {
+    "param": "위험군 분류",
+    "value": "RG0/RG1/RG2/RG3",
+    "unit": "-",
+    "is_scope_selector": false
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Gives guidance for evaluating the photobiological safety of lamps and lamp systems including luminaires. Specifies exposure limits, reference measurement technique and classification scheme for incoherent broadband optical radiation sources (200 nm-3000 nm), excluding lasers.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/en/publication/7076",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "베이스 표준 현행 Ed.1.0:2006 (CIE S 009:2002 기반). UV제품 등 후속 파트(62471-6:2022, 62471-7:2023) 별도 존재. base 부분 갱신판 없음"
+  }
+ },
+ {
+  "doc_id": "IEC 61347-2-7",
+  "edition": "3.2",
+  "year": 2021,
+  "status": "active",
+  "doc_type": "IS",
+  "title_en": "Controlgear for electric light sources - Safety - Part 2-7: Particular requirements for ESSS supplied electronic controlgear for emergency lighting (self-contained)",
+  "title_ko": "전기광원용 제어장치 - 안전 - 제2-7부: 비상조명(자체전원형)용 ESSS 공급 전자식 제어장치의 개별 요구사항",
+  "tc_sc": "TC 34 / SC 34C",
+  "ics": "29.140.99",
+  "f1": {
+   "L1": "APP",
+   "L2": "APP-03",
+   "L3": "제어장치(controlgear)",
+   "L4": "비상조명용 전자식 제어장치(자체전원형)",
+   "L5": "Part 2-7"
+  },
+  "secondary": [
+   "SAF-06"
+  ],
+  "f2": [
+   "일반",
+   "가정·유사설비"
+  ],
+  "f3": "vertical_product",
+  "f5": [
+   "안전",
+   "제품요구사항",
+   "시험방법"
+  ],
+  "rating": [
+   {
+    "param": "전원종류",
+    "value": "ESSS(전지 등 안전용 전원)",
+    "unit": "-",
+    "is_scope_selector": true
+   }
+  ],
+  "current_sel": false,
+  "scope_text": "Specifies particular safety requirements for electric source for safety services (ESSS, e.g. battery) supplied electronic controlgear for maintained and non-maintained self-contained emergency lighting, as specified in IEC 60598-2-22.",
+  "scope_q": "verified-summary",
+  "src": {
+   "url": "https://webstore.iec.ch/publication/72858",
+   "accessed": "2026-05-30",
+   "type": "workflow-research"
+  },
+  "verif": {
+   "status": "verified",
+   "note": "현행 통합본 Ed.3.2 = Ed.3.0:2011 + A1:2017 + A2:2021 (CSV pub 72858). A2:2021에서 표제가 'battery supplied' → 'ESSS supplied'로 변경"
+  }
+ }
+]
